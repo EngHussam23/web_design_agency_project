@@ -1,0 +1,175 @@
+body {
+  font-family: "Poppins", sans-serif;
+  margin: 25px 50px 0 50px;
+  background-color: #faf9f6;
+  display: flex;
+  flex-direction: column;
+  min-height: 95vh;
+}
+
+.main {
+  flex: 1;
+}
+
+footer {
+  text-align: right;
+  color: midnightblue;
+}
+
+/* Desktop */
+@media (min-width: 769px) {
+  .logo {
+    width: 200px;
+    height: auto;
+  }
+
+  h1 {
+    font-size: 5rem;
+  }
+
+  h1>span {
+    color: midnightblue;
+  }
+
+  .body-section {
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .card {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    align-items: center;
+    width: 50%;
+    padding: 8px;
+  }
+
+  .card-body {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .tile-image {
+    width: 100%;
+    border-radius: 12px;
+    box-shadow: rgba(25, 25, 112, 0.5) 2px 2px 16px;
+  }
+
+  .card-title {
+    font-size: 2.5rem;
+    color: midnightblue;
+    margin: 0;
+  }
+
+  .card-text {
+    width: 100%;
+    font-size: 1.5rem;
+  }
+}
+
+/* Tablet */
+@media (min-width: 426px) and (max-width: 768px) {
+  .logo {
+    width: 125px;
+    height: auto;
+  }
+
+  h1 {
+    font-size: 4rem;
+  }
+
+  h1>span {
+    color: midnightblue;
+  }
+
+  .body-section {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 32px;
+  }
+
+  .card {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    width: 100%;
+    padding: 4px;
+  }
+
+  .card-body {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .tile-image {
+    width: 100%;
+    border-radius: 12px;
+    box-shadow: rgba(25, 25, 112, 0.5) 1px 1px 12px;
+  }
+
+  .card-title {
+    font-size: 2rem;
+    margin: 0;
+    color: midnightblue;
+  }
+
+  .card-text {
+    width: 100%;
+    font-size: 1.25rem;
+  }
+}
+
+/* Mobile */
+@media (max-width: 425px) {
+  .logo {
+    width: 100px;
+    height: auto;
+  }
+
+  h1 {
+    font-size: 2rem;
+  }
+
+  h1>span {
+    color: midnightblue;
+  }
+
+  .body-section {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 32px;
+  }
+
+  .card {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    width: 100%;
+    padding: 4px;
+  }
+
+  .card-body {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .tile-image {
+    width: 100%;
+    border-radius: 12px;
+    box-shadow: rgba(25, 25, 112, 0.5) 1px 1px 12px;
+  }
+
+  .card-title {
+    font-size: 1.5rem;
+    color: midnightblue;
+    margin: 0;
+  }
+
+  .card-text {
+    width: 100%;
+    font-size: 1rem;
+  }
+}
